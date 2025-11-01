@@ -1,0 +1,5 @@
+{
+  "name": "MP4 Player Keren",
+  "description": "A stylish and modern MP4 video player built with React and Tailwind CSS. Upload your local MP4 files and enjoy a seamless playback experience with custom controls.",
+  "requestFramePermissions": []
+}
